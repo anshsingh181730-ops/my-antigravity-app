@@ -1,36 +1,96 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Smart Resume Builder
 
-## Getting Started
+Finding the right job is not just about having a good resume—it's about having the right resume for the job you're applying to.
 
-First, run the development server:
+Smart Resume Builder is a web application that helps users understand how well their resume matches a specific job description. Simply upload your resume, paste the job description, and the application analyzes both to generate a match score out of 100.
 
-```bash
+Along with the score, it highlights the important skills that are missing from your resume and suggests what you should learn or improve. This helps users make their resumes stronger and increases their chances of getting shortlisted.
+
+Features
+
+- Upload your resume
+- Paste any job description
+- Get a resume match score (0–100)
+- Identify missing skills
+- Receive suggestions to improve your resume
+- Re-analyze your resume after making changes
+- Clean and responsive user interface
+
+Built With
+
+- Next.js
+- React
+- TypeScript
+- JavaScript
+- CSS / Tailwind CSS
+
+Project Structure
+Smart Resume Builder/
+
+── public/
+──> src/
+──> .gitignore
+──> package.json
+──> package-lock.json
+──> tsconfig.json
+──> next.config.ts
+──> eslint.config.mjs
+──> README.md
+
+Getting Started
+
+Clone the repository:
+
+git clone <https://github.com/your-username/Smart-Resume-Builder.git>
+
+Go to the project folder:
+cd Smart-Resume-Builder
+
+Install dependencies:
+npm install
+
+Start the development server:
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Now open your browser and visit:
+<http://localhost:3000>
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Screenshots
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+You can add screenshots of:
 
-## Learn More
+- Home Page
+- Resume Upload
+- Match Score
+- Skill Suggestions
 
-To learn more about Next.js, take a look at the following resources:
+Why I Built This Project
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+While applying for internships and jobs, I realized that many candidates don't know whether their resume actually matches the job requirements.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This project was built to solve that problem. Instead of guessing, users can upload their resume, compare it with a job description, and instantly see how well they match.
 
-## Deploy on Vercel
+The application not only gives a score but also suggests the skills that need improvement, making it easier to build a stronger resume over time.
 
+Future Improvements
+
+AI-generated resume suggestions
+Resume templates
+Download optimized resume
+User authentication
+Save previous analyses
+Learning resources for recommended skills
+Interview preparation based on missing skills
+
+GitHub: <https://github.com/anshsingh181730-ops>
+
+Support
+
+If you found this project useful, consider giving it a ⭐ on GitHub.
+
+Thank you for visiting!
+
+Deploy on Vercel
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
